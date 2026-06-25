@@ -423,5 +423,22 @@
     "featured": false,
     "toolOfTheWeek": false,
     "pricing": "Enterprise pricing"
+  },
+  {
+    "id": "26",
+    "name": "Remio",
+    "slug": "remio",
+    "tagline": "Local-first AI memory and personal knowledge base",
+    "description": "Remio parses files, webpages, recordings, emails, messages, images, and notes into local indexes and vectors for focused personal context retrieval.",
+    "about": "Remio is a local-first AI memory and knowledge base desktop app. It helps users turn personal and work context from files, webpages, meetings, emails, messages, images, and notes into searchable local indexes and vectors. This lets users retrieve focused context instead of repeatedly scanning folders or loading entire documents into prompts.",
+    "officialUrl": "https://remio.ai",
+    "thumbnailUrl": "/placeholder.svg",
+    "categories": ["Productivity", "Writing & Content"],
+    "tags": ["knowledge-base", "ai-memory", "local-first", "personal-context", "productivity"],
+    "rating": 4.7,
+    "reviewCount": 0,
+    "featured": false,
+    "toolOfTheWeek": false,
+    "pricing": "Freemium"
   }
 ]
